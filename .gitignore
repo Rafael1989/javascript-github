@@ -1,0 +1,36 @@
+# Git Ignore File
+# Ignore node_modules and package files
+node_modules/
+package-lock.json
+yarn.lock
+
+# Ignore environment variables
+.env
+.env.local
+.env.*.local
+
+# Ignore IDE specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Ignore OS files
+Thumbs.db
+*.log
+
+# Ignore build and dist folders
+dist/
+build/
+.cache/
+
+# Ignore backup files
+*.bak
+*.backup
+
+# Ignore temporary files
+tmp/
+temp/
+*.tmp

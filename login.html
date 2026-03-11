@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Login to your Weight Loss Competition account. Access your weight tracking dashboard and stay connected with competitors.">
+    <meta name="keywords" content="login, account, weight loss, fitness">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Login - Weight Loss Competition">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://weight-loss-competition.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Login",
+          "item": "https://weight-loss-competition.com/login.html"
+        }
+      ]
+    }
+    </script>
+    <title>Login - Access Your Weight Loss Account</title>
+    <link rel="canonical" href="https://weight-loss-competition.com/login.html">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="banner">
+        <div class="banner-content">
+            <div class="banner-text">
+                <h1>Weight Loss Competition</h1>
+            </div>
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=100&h=100&fit=crop" alt="Dumbbell weight training equipment for fitness and weight loss" class="banner-image">
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">WebApp</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="add-weight.html" class="nav-link">Add Weight</a></li>
+                <li><a href="show-weights.html" class="nav-link">Show Weights</a></li>
+                <li><a href="admin.html" class="nav-link">Admin</a></li>
+                <li><a href="login.html" class="nav-link">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="section">
+            <div class="login-container">
+                <div class="login-header">
+                    <h1>Welcome Back</h1>
+                    <p class="subtitle">Access your Weight Tracking Account</p>
+                </div>
+                
+                <form class="login-form" id="loginForm">
+                    <div class="form-group">
+                        <label for="username" class="form-label">Username</label>
+                        <input 
+                            type="text" 
+                            id="username"
+                            placeholder="Enter your username" 
+                            class="form-input" 
+                            required
+                        >
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password" class="form-label">Password</label>
+                        <input 
+                            type="password" 
+                            id="password"
+                            placeholder="Enter your password" 
+                            class="form-input" 
+                            required
+                        >
+                    </div>
+                    
+                    <div class="form-group checkbox">
+                        <input 
+                            type="checkbox" 
+                            id="rememberMe"
+                            class="form-checkbox"
+                        >
+                        <label for="rememberMe" class="checkbox-label">Remember me</label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-full">Login</button>
+                </form>
+                
+                <div id="loginMessage" class="form-message"></div>
+                
+                <div class="login-links">
+                    <p>Don't have an account? <a href="#" class="link">Sign up here</a></p>
+                    <p><a href="#" class="link">Forgot your password?</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Web App Boilerplate. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

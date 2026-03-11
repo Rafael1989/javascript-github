@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Easily add and track your daily weight entries. Monitor your weight loss progress with our simple weight tracking tool.">
+    <meta name="keywords" content="add weight, weight tracking, daily weight, fitness progress, weight loss">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Add Weight - Weight Loss Competition">
+    <meta property="og:description" content="Track your weight progress with our easy-to-use daily weight entry tool.">
+    <meta property="og:type" content="website">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://weight-loss-competition.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Add Weight",
+          "item": "https://weight-loss-competition.com/add-weight.html"
+        }
+      ]
+    }
+    </script>
+    <title>Add Weight - Track Your Daily Progress</title>
+    <link rel="canonical" href="https://weight-loss-competition.com/add-weight.html">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="banner">
+        <div class="banner-content">
+            <div class="banner-text">
+                <h1>Weight Loss Competition</h1>
+            </div>
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=100&h=100&fit=crop" alt="Dumbbell weight training equipment for fitness and weight loss" class="banner-image">
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">WebApp</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="add-weight.html" class="nav-link">Add Weight</a></li>
+                <li><a href="show-weights.html" class="nav-link">Show Weights</a></li>
+                <li><a href="admin.html" class="nav-link">Admin</a></li>
+                <li><a href="login.html" class="nav-link">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="section">
+            <div class="two-column-layout">
+                <div class="column-70">
+                    <h2>Enter Weight</h2>
+                    <p class="subtitle">Track your daily weight progress</p>
+                    
+                    <form class="weight-entry-form" id="weightForm">
+                        <div class="form-group">
+                            <label for="weightValue" class="form-label">Weight (kg)</label>
+                            <input 
+                                type="number" 
+                                id="weightValue"
+                                placeholder="Enter your weight" 
+                                class="form-input" 
+                                step="0.1"
+                                min="0"
+                                required
+                            >
+                        </div>
+                        <button type="submit" class="btn btn-primary">Save Weight Entry</button>
+                    </form>
+                    <div id="weightMessage" class="form-message"></div>
+                </div>
+                
+                <div class="column-30">
+                    <div class="sidebar-box">
+                        <h3>Healthy Living Resources</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
+                        
+                        <div class="articles-links">
+                            <a href="#" class="article-link">10 Benefits of Eating Vegetables Daily</a>
+                            <a href="#" class="article-link">The Complete Guide to Balanced Nutrition</a>
+                            <a href="#" class="article-link">Weight Management Tips for Beginners</a>
+                            <a href="#" class="article-link">Understanding Macronutrients and Micronutrients</a>
+                            <a href="#" class="article-link">Healthy Recipes for Busy Professionals</a>
+                            <a href="#" class="article-link">The Science Behind Calorie Counting</a>
+                            <a href="#" class="article-link">Fitness and Nutrition: A Perfect Combination</a>
+                            <a href="#" class="article-link">Mental Health and Healthy Eating Habits</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Web App Boilerplate. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

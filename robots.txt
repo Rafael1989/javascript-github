@@ -1,0 +1,23 @@
+# Robots.txt for Weight Loss Competition Website
+# Allows search engines to crawl all public pages
+
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /add-weight.html
+Allow: /show-weights.html
+Allow: /login.html
+Disallow: /admin.html
+Disallow: /JavaScript/
+
+# Specific rules for search engines
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://weight-loss-competition.com/sitemap.xml
